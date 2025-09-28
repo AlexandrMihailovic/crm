@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+/* Tailwind CSS 4 - Semantic Color Palette */
+@theme {
+    --color-primary: #003153;
+    --color-secondary: #3B7ACA;
+    --color-accent: #E5E9F0;
+    --color-surface: #F2F3F9 ;
+    --color-dark: #1F2123;
+    --color-foreground: #4A5055;
+    --color-muted: #8E8E8E;
+    --color-border: #A0A3A6;
+    --color-input: #83888E;
+    --color-danger: #BC0D19;
+    --color-destructive: #D41C29;
+    --color-warning: #A1000C;
+
+    /* Button styles */
+    --default-button-font-size: 0.875rem;
+}
+
+/* Global font application */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-dark);
+    font-size: 0.875rem; /* 14px */
+}
+
+/* Button font size */
+button, .btn, [type="button"], [type="submit"], [type="reset"], .p-button {
+    font-size: var(--default-button-font-size) !important;
+    cursor: pointer !important;
+}
